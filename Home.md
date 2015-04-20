@@ -7,6 +7,6 @@
 
    If the GUI shows without problems after typing the command, _NoClassDefFoundError_ is usually because muJava can’t find the class. This is probably because either the classpath is set incorrectly (not pointing to the correct files or folders), or the compiled .class file is not in the class folder.
 
-2. Question: muJava is able to generate mutants, but it cannot kill anyone of them. 
+2. Question: muJava is able to generate mutants, but it cannot kill any of them. 
 
    Answer: First, please make sure that your tests are correct (Now, muJava accepts JUnit tests). Then, please check the setting of your operating system's classpath. If the _classes_ folder of muJava is included in the classpath, please remove it, because it makes muJava load the original class file, instead of the mutants.
