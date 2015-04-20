@@ -3,7 +3,7 @@
 1. **Question**: muJava throws a _NoClassDefFoundError_ exception, as shown in the screenshot below:
 ![NoClassDefFoundError](http://cs.gmu.edu/~ldeng2/mujava_images/q1.png)
 
-   **Answer**: If the exception is thrown right after typing the command "GenMutansMain" without showing the GUI, it is usually due to corrupted result data in the result folder. You should delete everything in the result folder and try again. (It might work if you just delete the corrupted data, but it's probably simplest to just delete everything.)
+   **Answer**: If the exception is thrown right after typing the command "GenMutantsMain" without showing the GUI, it is usually due to corrupted result data in the result folder. You should delete everything in the result folder and try again. (It might work if you just delete the corrupted data, but it's probably simplest to just delete everything.)
 
    If the GUI shows without problems after typing the command, _NoClassDefFoundError_ is usually because muJava can’t find the class. This is probably because either the classpath is set incorrectly (not pointing to the correct files or folders), or the compiled .class file is not in the class folder.
 
